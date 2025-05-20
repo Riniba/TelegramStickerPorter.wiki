@@ -112,7 +112,7 @@ TelegramStickerPorter.exe
  - Telegram 频道：https://t.me/RinibaChannel
  - Telegram 群组：https://t.me/RinibaGroup
 
----
+
 ---
 
 感谢使用 TelegramStickerPorter 🙏  

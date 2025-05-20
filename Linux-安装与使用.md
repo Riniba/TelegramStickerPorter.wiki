@@ -1,5 +1,4 @@
-
-# 🐧 Linux 安装与使用指南（推荐使用 1Panel 或 宝塔）
+#  Linux 安装与使用指南（推荐使用 1Panel 或 宝塔）
 
 本程序支持在 Ubuntu / Debian 等 Linux 系统中运行。**推荐使用 1Panel 或 宝塔 面板部署，简单高效。**
 
@@ -7,7 +6,7 @@
 
 ---
 
-## 📦 第一步：下载软件包
+##  第一步：下载软件包
 
 请前往 [Releases 页面](../../TelegramStickerPorter/releases)，根据服务器架构下载对应的压缩包：
 
@@ -18,11 +17,14 @@
 
 ---
 
-## 🤖 第二步：申请 Bot Token
+##  第二步：申请 Bot Token
 
 1. 在 Telegram 中搜索并进入 [`@BotFather`](https://t.me/BotFather)
+
 2. 发送 `/newbot` 创建机器人
+
 3. 按提示输入名称和用户名
+
 4. 创建成功后，BotFather 会返回一段形如：
 
    ```
@@ -33,18 +35,20 @@
 
 ---
 
-## 🚀 第三步：部署方式一 - 使用 1Panel（推荐）
+##  第三步：部署方式一 - 使用 1Panel（推荐）
 
 ### 🛠 1Panel 是什么？
 
 [1Panel](https://1panel.cn/) 是一个轻量级服务器运维面板，支持自定义服务管理，部署便捷。
-[1Panel安装教程](https://1panel.cn/docs/installation/online_installation/)
-安装完成后进行下一步
----
 
-### ✅ 部署流程（详细步骤）：
+如何安装1panel-->[1Panel安装教程](https://1panel.cn/docs/installation/online_installation/)
+
+
+
+###  部署流程（详细步骤）：
 
 #### 1. 上传并解压程序包
+
 1. 登录 1Panel 面板后台
 2. 左侧点击「**文件管理器**」
 3. 进入你希望部署的目录（推荐路径：`/opt/TelegramStickerPorter`）
@@ -56,6 +60,7 @@
 ```
 
 #### 2. 配置 `appsettings.json`
+
 1. 找到并编辑以下文件：
 
 ```
@@ -101,16 +106,17 @@
 3. 点击右上角「创建守护进程」
 4. 填写以下配置：
 
-| 项目     | 内容                                                         |
-| -------- | ------------------------------------------------------------ |
-| 名称     | `TelegramStickerPorter`                                      |
-| 启动用户 | `root`                                       |
+| 项目     | 内容                                               |
+| -------- | -------------------------------------------------- |
+| 名称     | `TelegramStickerPorter`                            |
+| 启动用户 | `root`                                             |
 | 启动命令 | `/opt/TelegramStickerPorter/TelegramStickerPorter` |
-| 启动目录 | `/opt/TelegramStickerPorter`         |
-| 进程数量 | `1`                                                     |
+| 启动目录 | `/opt/TelegramStickerPorter`                       |
+| 进程数量 | `1`                                                |
 
 
 5. 点击「确认」，然后在守护进程列表中点击「启动」
+
 6. 切换到【应用日志】，确认日志输出为：
 
    ```
@@ -121,16 +127,15 @@
 
 ---
 
-## 🚀 第三步：部署方式二 - 使用宝塔面板
+## 第三步：部署方式二 - 使用宝塔面板
 
-### 🛠 宝塔面板是什么？
+###  🛠宝塔面板是什么？
 
 [宝塔面板](https://www.bt.cn/) 是国内广泛使用的 Linux 可视化管理面板，支持服务、网站、任务计划等管理。
-[宝塔安装教程](https://www.bt.cn/new/download.html)
-安装完成后进行下一步
----
 
-### ✅ 部署流程（详细步骤）：
+如何安装宝塔-->[宝塔安装教程](https://www.bt.cn/new/download.html)
+
+### 部署流程（详细步骤）：
 
 #### 1. 上传并解压程序包
 
@@ -167,7 +172,7 @@
 
 | 项目     | 设置值 |
 | -------- | ------ |
-| 权限     | `0777` |
+| 权限     | `777`  |
 | 所属用户 | `root` |
 | 用户组   | `root` |
 
@@ -175,27 +180,37 @@
 #### 4. 启动服务（推荐使用 Supervisor 插件）
 
 1. 需要在应用商店安装宝塔的【Supervisor 管理器】插件（如未安装）
+
 2. 打开Supervisor 管理器添加新的守护进程配置：
 
    - **名称**：TelegramStickerPorter
+
    - **运行用户**：`root`
+
    - **进程**：`1`
+
    - **优先级**：`999`
+
    - **运行目录**：`/www/server/TelegramStickerPorter`
+
    - **启动命令**：
+
      ```/www/server/TelegramStickerPorter/TelegramStickerPorter
+     
      ```
 
 
 3. 点击【保存并启动】
+
 4. 查看 Supervisor 日志，确认输出成功
+
    ```
    机器人正常运行中
    ```
 
 ---
 
-## ✅ 注意事项
+##  注意事项
 
 - ❗ 本程序**必须在能够连接 Telegram 的服务器环境中运行**
 - ✅ 推荐香港、新加坡、德国等地区的 VPS
@@ -212,4 +227,4 @@
 
 
 感谢使用 TelegramStickerPorter 🙏
-```
+

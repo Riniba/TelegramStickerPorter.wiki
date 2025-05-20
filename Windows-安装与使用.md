@@ -117,4 +117,4 @@ TelegramStickerPorter.exe
 
 感谢使用 TelegramStickerPorter 🙏  
 欢迎 Star 项目支持开发！
-```
+

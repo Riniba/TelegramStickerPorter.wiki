@@ -1,11 +1,10 @@
-
 # 💻 Windows 安装与使用指南
 
 本项目支持在 Windows 系统下运行，提供多种架构版本（x86 / x64 / arm64）。无需安装，解压即可使用。
 
 ---
 
-## 📦 1. 下载软件
+##  1. 下载软件
 
 请根据你的操作系统架构，下载对应的压缩包：
 
@@ -17,7 +16,7 @@
 
 ---
 
-## 📂 2. 解压文件
+##  2. 解压文件
 
 将下载好的 `.zip` 文件解压到任意目录，例如：
 
@@ -37,7 +36,7 @@ TelegramStickerPorter/
 
 ---
 
-## 🌐 3. 设置代理（仅在无法连接 Telegram 时需要）
+##  3. 设置代理（仅在无法连接 Telegram 时需要）
 
 如果你的设备 **无法直接访问 Telegram**，建议使用 [v2rayN](https://github.com/2dust/v2rayN) 工具来配置代理。
 
@@ -52,7 +51,7 @@ TelegramStickerPorter/
 
 ---
 
-## 🤖 4. 创建 Telegram Bot
+##  4. 创建 Telegram Bot
 
 打开 Telegram，搜索并私聊 [@BotFather](https://t.me/BotFather)，创建一个属于你的 Bot：
 
@@ -65,7 +64,7 @@ TelegramStickerPorter/
 
 ---
 
-## ⚙️ 5. 配置机器人 Token
+##  5. 配置机器人 Token
 
 编辑解压目录下的 `appsettings.json` 文件，设置你的 Bot Token：
 
@@ -81,7 +80,7 @@ TelegramStickerPorter/
 
 ---
 
-## 🚀 6. 启动软件
+##  6. 启动软件
 
 双击运行：
 
@@ -93,7 +92,7 @@ TelegramStickerPorter.exe
 
 ---
 
-## 🧩 附加说明
+##  附加说明
 
 - 程序为绿色版，无需安装，直接运行即可
 - 如果你希望程序随系统启动，可使用：
@@ -103,7 +102,7 @@ TelegramStickerPorter.exe
 
 ---
 
-## ❓ 常见问题
+##  常见问题
 
 如遇到问题，请在 [Issues](../../TelegramStickerPorter/issues) 中反馈。
 
@@ -117,4 +116,3 @@ TelegramStickerPorter.exe
 
 感谢使用 TelegramStickerPorter 🙏  
 欢迎 Star 项目支持开发！
-

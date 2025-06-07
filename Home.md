@@ -19,7 +19,8 @@
 
 请选择你的操作系统，前往对应的安装与使用文档：
 
-- 🐧 [Linux（如Ubuntu / Debian等）](./Linux-安装与使用)
+- 🐧 [Linux 安装与使用（宝塔 aaPanel面板）](./Linux-安装与使用（宝塔-aaPanel面板）)
+- 🐧 [Linux 安装与使用（1panel面板）](./Linux-安装与使用（1panel面板）)
 - 💻 [Windows（x86 / x64）](./Windows-安装与使用)
 
 你可以在每个页面中找到：

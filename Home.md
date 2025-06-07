@@ -21,6 +21,7 @@
 
 - 🐧 [Linux 安装与使用（宝塔 aaPanel面板）](./Linux-安装与使用（宝塔-aaPanel面板）)
 - 🐧 [Linux 安装与使用（1panel面板）](./Linux-安装与使用（1panel面板）)
+- 🐧 [Docker 部署指南](./Docker-部署指南)
 - 💻 [Windows（x86 / x64）](./Windows-安装与使用)
 
 你可以在每个页面中找到：

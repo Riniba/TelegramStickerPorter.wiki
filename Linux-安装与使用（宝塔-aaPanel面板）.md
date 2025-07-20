@@ -88,6 +88,12 @@
 
 2. 打开Supervisor 管理器添加新的守护进程配置：
 
+   ```
+   启动命令就是程序所在目录/TelegramStickerPorter
+   启动目录就是程序所在目录
+
+   ```
+
    - **名称**：TelegramStickerPorter
 
    - **运行用户**：`root`

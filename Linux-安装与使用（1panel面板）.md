@@ -100,7 +100,13 @@
 1. 在 1Panel 左侧导航栏点击 **工具箱 > 进程守护**
 2. 如未安装Supervisor请自行参考1panel教程安装-->[Supervisor教程](https://1panel.cn/docs/user_manual/toolbox/supervisor/?h=supervisor)
 3. 点击右上角「创建守护进程」
-4. 填写以下配置：
+4. 填写以下参考配置：
+
+   ```
+   启动命令就是程序所在目录/TelegramStickerPorter
+   启动目录就是程序所在目录
+
+   ```
 
 | 项目     | 内容                                               |
 | -------- | -------------------------------------------------- |

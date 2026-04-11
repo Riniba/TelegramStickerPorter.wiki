@@ -26,7 +26,7 @@ docker run -d \
 docker logs telegram-sticker-porter
 ```
 
-> ⚠️ 注意：本项目默认监听 `5000` 端口，不包含网页界面，运行后可在日志中查看启动状态。
+> ⚠️ 注意：本项目默认监听 `5005` 端口，不包含网页界面，运行后可在日志中查看启动状态。
 
 ## Docker 安装
 
@@ -99,7 +99,7 @@ docker run hello-world
 docker run -d \
   --name telegram-sticker-porter \
   --restart unless-stopped \
-  -p 5000:5000 \
+  -p 5005:5005 \
   -e ASPNETCORE_ENVIRONMENT=Production \
   -e Telegram__BotToken="你的 BotToken" \
   ghcr.io/riniba/telegramstickerporter:latest
@@ -113,7 +113,7 @@ mkdir -p ~/telegram-sticker-porter-data
 docker run -d \
   --name telegram-sticker-porter \
   --restart unless-stopped \
-  -p 5000:5000 \
+  -p 5005:5005 \
   -v ~/telegram-sticker-porter-data:/app \
   -e Telegram__BotToken="你的 BotToken" \
   ghcr.io/riniba/telegramstickerporter:latest
@@ -132,7 +132,7 @@ services:
     container_name: telegram-sticker-porter
     restart: unless-stopped
     ports:
-      - "5000:5000"
+      - "5005:5005"
     volumes:
       - ./data:/app
     environment:
@@ -150,7 +150,7 @@ docker-compose up -d
 
 ### 默认配置
 
-- 监听端口：5000
+- 监听端口：5005
 - 环境：Production
 - 配置文件位置：`/app/appsettings.Production.json`
 
@@ -209,7 +209,7 @@ EOF
 docker run -d \
   --name telegram-sticker-porter \
   --restart unless-stopped \
-  -p 5000:5000 \
+  -p 5005:5005 \
   -v $(pwd)/appsettings.Production.json:/app/appsettings.Production.json \
   -v ~/telegram-sticker-porter-data:/app \
   ghcr.io/riniba/telegramstickerporter:latest
@@ -259,7 +259,7 @@ docker rm telegram-sticker-porter
 docker run -d \
   --name telegram-sticker-porter \
   --restart unless-stopped \
-  -p 5000:5000 \
+  -p 5005:5005 \
   -v ~/telegram-sticker-porter-data:/app \
   -e Telegram__BotToken="你的 BotToken" \
   ghcr.io/riniba/telegramstickerporter:latest
@@ -281,15 +281,15 @@ docker-compose up -d
 
 ```bash
 # 检查端口占用
-netstat -tulpn | grep :5000
+netstat -tulpn | grep :5005
 # 或使用 ss 命令
-ss -tulpn | grep :5000
+ss -tulpn | grep :5005
 
 # 解决方案：更换端口
 docker run -d \
   --name telegram-sticker-porter \
   --restart unless-stopped \
-  -p 5001:5000 \
+  -p 5001:5005 \
   -e Telegram__BotToken="你的 BotToken" \
   ghcr.io/riniba/telegramstickerporter:latest
 ```

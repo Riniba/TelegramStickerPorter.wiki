@@ -19,7 +19,7 @@ docker pull ghcr.io/riniba/telegramstickerporter:latest
 docker run -d \
   --name telegram-sticker-porter \
   --restart unless-stopped \
-  -p 5000:5000 \
+  -p 5005:5005 \
   -e Telegram__BotToken="你的 BotToken" \
   ghcr.io/riniba/telegramstickerporter:latest
 
